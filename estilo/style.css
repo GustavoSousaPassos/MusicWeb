@@ -75,7 +75,6 @@ a
 
 dt
 {
-    font-style: italic;
     font-weight: bolder;
     display: inline;
 }
@@ -99,7 +98,6 @@ h1
 
 .sub-list dt
 {
-    font-style: normal;
-    font-weight: bolder;
+    font-style: italic;
     display: inline;
 }

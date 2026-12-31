@@ -1,284 +1,128 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="../img/fGui.ico" type="image/x-icon">
-    <title>MusicWeb - Teoria Musical</title>
+    <meta name="theme-color" content="#18211b">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../img/fGui.ico" sizes="any">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
     <link rel="stylesheet" href="../estilo/style.css">
+    <title>MusicWeb - Teoria Musical</title>
 </head>
+
 <body>
-    <header>
-            <a href="../index.html" id="home">MusicWeb</a>
-            <a href="teoria.html">Teoria</a> 
-            <a href="equi.html">Equipamento</a> 
-            <a href="dicas.html">Dicas</a> 
+    <header id="topo" class="menuTopo">
+        <a href="../index.html" id="home">MusicWeb</a>
+        <nav aria-label="Navegação principal">
+            <a href="teoria.html" aria-current="page">Teoria</a>
+            <a href="equi.html">Equipamento</a>
+            <a href="dicas.html">Dicas</a>
+        </nav>
     </header>
-    
+
     <main>
         <h1>Teoria Musical</h1>
 
-        <div class="indice">
+        <nav class="indice" aria-label="Índice da página">
+            <p class="indice-titulo">Nesta página</p>
             <ol>
-                <li><a href="#pt1">Conceitos sobre o som</a></li>
+                <li><a href="#pt1">Conceitos do som</a></li>
                 <li><a href="#pt2">Elementos da música</a></li>
                 <li><a href="#pt3">Intervalos musicais</a></li>
                 <li><a href="#pt4">Escalas musicais</a></li>
                 <li><a href="#pt5">Acordes</a></li>
-                <li><a href="#pt6">Campo harmonico</a></li>
+                <li><a href="#pt6">Campo harmônico</a></li>
                 <li><a href="#pt7">Harmonia funcional</a></li>
             </ol>
-        </div>
+        </nav>
 
         <h2 id="pt1">Conceitos do som</h2>
         <ul>
-            <dl>
-            
-                <li>
-                    <dt>Volume/Intensidade:</dt>
-                    <dd>Define se o som é  forte(com mais energia e que se destacam no ritmo) ou fraco (mais suaves);</dd>
-                </li>
+            <li><strong>Volume / Intensidade:</strong> define se o som é forte (com mais energia, destacando-se no ritmo) ou fraco (mais suave).</li>
+            <li><strong>Altura:</strong> ligada à frequência, diferencia sons agudos (alta frequência) de graves (baixa frequência). No início é comum confundir altura com volume, mas com o tempo fica fácil diferenciá-los.</li>
+            <li><strong>Duração:</strong> determina se as notas são curtas ou longas com base em uma pulsação que guia o ritmo da música. Na partitura, existem figuras próprias que indicam a duração de cada nota e das pausas.</li>
+            <li><strong>Timbre:</strong> aquilo que nos faz distinguir a origem do som. É por meio do timbre que reconhecemos quem ou o que produziu o som, seja um instrumento específico (como violão, bateria ou contrabaixo) ou um cantor conhecido.</li>
+        </ul>
 
-       
-                <li>
-                    <dt>Altura:</dt>
-                    <dd>No sentido de frequência, difine o sons agudos(alta frequência) e graves(baixa frequência). No inicio pode-se confundir esse conceito com o anterior, mas conforme o tempo será possível diferencia-los com constancia;</dd>
-                </li>
-
-                <li>
-                    
-                    <dt>Duração:</dt>
-                    <dd>Determina se as notas curtas e longas com base em uma pulsação que define o ritmo da música. Na partidiura pode-se encontrar vários elementos que nos indica a duração de cada nota;Espaço de tempo entre as notas</dd>
-                </li>
-
-                <li>
-                    <dt>Timbre:</dt>
-                    <dd>Aquilo que nos faz distinguir a origem do som. Através do timbre que sabemos quem ou o que gerou o tal som, podendo ser tanto de um instrumento especifico(como um violão, bateria, um contra baixo) ou de um cantor conhecido.</dd>
-                </li>
-            </dl>
-        </ul>    
-
-        <h2 id="pt2">Elementos da Música</h2>
+        <h2 id="pt2">Elementos da música</h2>
         <ul>
-            <dl>
-                <li>
-                    <dt>Ritmo: </dt>
-                    <dd>Organização musical em relação a acentuação e a duração das notas;</dd>
-                </li>
-
-                <li>
-                    <dt>Melodia: </dt>
-                    <dd>É a organização dos sons em relação as alturas das notas, formado por uma sequência de notas tocadas sucessivamente. Muito comum reconhecemos esse elemento em uma canção especifica já que é isso que o vocal canta. Depende do ritmo;</dd>
-                </li>
-
-                <li>
-                    <dt>Harmonia:</dt> 
-                    <dd>estudo com foco nas relações entre sons (notas) tocados simultaneamente e como eles funcionam dentro de uma estrutura musical. Dá corpo a música e permite que a melodia tenha um contexto.</dd>
-                </li>
-                <!--Harmonia é a organização simultânea de sons (notas) no tempo, com foco nas relações entre esses sons e como eles funcionam dentro de uma estrutura musical.-->
-
-            </dl>
+            <li><strong>Ritmo:</strong> organização musical relacionada à acentuação e à duração das notas no tempo.</li>
+            <li><strong>Melodia:</strong> organização dos sons quanto às alturas das notas, formando uma sequência tocada sucessivamente. Costuma ser o elemento que mais reconhecemos em uma canção, já que é o que o vocal canta, e depende diretamente do ritmo.</li>
+            <li><strong>Harmonia:</strong> estudo focado nas relações entre sons (notas) tocados simultaneamente e em como eles funcionam dentro de uma estrutura musical. Dá corpo à música e fornece contexto para a melodia.</li>
         </ul>
 
         <h2 id="pt3">Intervalos musicais</h2>
-        <p>Para uma melhor clareza, utilizarei uma analogia simples. Quando queremos saber a distância entre uma coisa e outra, usamos unidades de medidas para para media-las, como em centímetros ou kilometros. No caso do tom funciona da mesma maneira em relação as notas. Ou seja, o intervalo é a forma que medimos a distância entre as notas.</p>
-        <p>Os intervalos são dividos em dois grupos: tons e semitons</p>
+        <p>Para ficar mais claro, pense em uma analogia simples: quando queremos saber a distância entre dois pontos, usamos unidades de medida como centímetros ou quilômetros. Na música acontece algo parecido para medir a distância entre as notas — é isso que chamamos de intervalo.</p>
+        <p>Os intervalos são divididos em duas unidades básicas: tons e semitons.</p>
         <ul>
-            <dl>
-                <li>
-                    <dt>Tom: </dt> 
-                    <dd>Distância de duas notas;</dd>
-                </li>
-                <li>
-                    <dt>Semitom:</dt>
-                    <dd>Distância de uma nota.</dd>
-                </li>
-            </dl>
+            <li><strong>Semitom:</strong> menor distância entre duas notas (na escala cromática ocidental).</li>
+            <li><strong>Tom:</strong> distância equivalente a dois semitons.</li>
         </ul>
 
-        <p>Entendo melhor esse conceito é possível a partir dele identificar e encontrar as notas no instrumento, formar escalas e compreender a característica de uma nota em um contexto expecifico. Na música, uma nota vai seguir por doze segmentos até que ela se repita em uma frquência mais alta. Cada segmento é composto por uma nota que quando comparado com a nota de referência, possui uma identidade harmonica própria. Esses dozes intervalos são classificados da seguinte forma: </p>
+        <p>Entendendo melhor esse conceito, fica possível identificar e encontrar as notas no braço do instrumento, formar escalas e perceber a característica de cada nota em um contexto específico. Na música ocidental, uma nota percorre doze passos até se repetir em uma frequência mais alta (uma oitava acima). Quando comparados à nota de referência, esses doze intervalos possuem características próprias:</p>
 
         <ul>
-            <dl>
-                <li>
-                    <dt>Segunda menor: </dt>
-                    <dd>Com uma distncia de um semitom. Tem um som mais desonante, com uma caracteristica mais tensa, maligna, obscura;</dd>
-                </li>
-                <li>
-                    <dt>Segunda maior: </dt>
-                    <dd>Possui uma distância de um tom (ou dois semitons). Não tem uma característica muito marcante e definida, mas tem muita importancia na fluidez em um música, principalmente em tonalidades maiores.</dd>
-                </li>
-                
-                <li>
-                    <dt>terça menor: </dt>
-                    <dd>Tendo uma distância de um tom e meio(três semitons), e muito comum aparecer em músicas de rock e blues, sendo um intervalo facil de reconhecer e bem característico da escala pentatônica. Tem como principal característica uma sonoridade mais melancólica e triste.</dd>
-                </li>
-
-                <li>
-                    <dt>Terça maior: </dt>
-                    <dd>Um intervalo cosonante, possui uma intervalo de 2 tons(ous 4 semitons). Muito atribuido a um som brilhante, claro e alegre.</dd>
-                </li>
-
-                <li>
-                    <dt>Quarta justa:</dt>
-                    <dd>Também conhecida como quarta perfeita, tem um intervalo de 2 tons e meio(5 semitons). Como intervalo cosonante, é associado pela firmeza, equilibrio e estável, não sendo muito tensa nem muito relaxada.</dd>
-                </li>
-
-                <li>
-                    <dt>Quarta aumentada / quinta diminuta:</dt>
-                    <dd>Conhecida também como trítono, é um dos intervalos mais disonates de todos, sendo mais tenso e aberto que a segunda menor. Tem uma distância de 3 tons(6 semitons), tendo uma caracteristica mais sombria, alarmante, intensa.</dd>
-                </li>
-
-                <li>
-                    <dt>Quinta justa: </dt>
-                    <dd>Tem uma distância de 3 tons e meio (7 semitons) e tem como característica ser forte e estável. É ela que coloca peso a nota fundamental e aos acordes, principalmente ao que dá caracterítica aos power chords.</dd>
-                </li>
-
-                <li>
-                    <dt>Sexta menor: </dt>
-                    <dd>Dependendo do contexto pode soar tanto de modo disonante tanto resonante. Tem  4 tons(8 semitons), tendo por definição uma tensão emocional.</dd>
-                </li>
-
-                <li>
-                    <dt>Sexta maior: </dt>
-                    <dd>Intervalo consonante com  uma distância de 4 tons e meio(9 semitons), possuindo como caracteristica um som mais doce, caloroso e alegre.</dd>
-                </li>
-
-                <li>
-                    <dt>Sétima menor</dt>
-                    <dd>Intervalo dissonante, mas com uma tensão suave que carrega uma sensação que pede uma resolução para a nota fundamental. Possui uma distância de 5 tons(10 semitons), além ser caracterizado com uma sonoridade mais introspectiva e melancólica.</dd>
-                </li>
-
-                <li>
-                    <dt>Sétima maior</dt>
-                    <dd>Um intervalo aberto e dissonante, tendo uma distância de 5 tons e meio(10 semitons). Tem uma característica mais instável, que pode trazer uma sensação de esperança e elevação.</dd>
-                </li>
-
-                <li>
-                    <dt>Oitava justa: </dt>
-                    <dd>Práticamente a nota fundamental elevada a 6 tons( 12 semitons), sendo considerado uma consonante perfeito (ou seja, sem nenhuma tensão e soando totalmente estável), é caracterizado por um som mais agradável, relaxado, suave.</dd>
-                </li>
-            </dl>
+            <li><strong>Segunda menor:</strong> distância de 1 semitom. Tem um som mais dissonante, com característica tensa e obscura.</li>
+            <li><strong>Segunda maior:</strong> distância de 1 tom (2 semitons). Não tem uma cor tão extrema sozinha, mas é muito importante para a fluidez da música, principalmente em tonalidades maiores.</li>
+            <li><strong>Terça menor:</strong> distância de 1 tom e meio (3 semitons). Aparece bastante no rock e no blues, sendo fácil de reconhecer e bem característica da escala pentatônica menor, com sonoridade mais melancólica.</li>
+            <li><strong>Terça maior:</strong> distância de 2 tons (4 semitons). Intervalo consonante, geralmente associado a um som brilhante, claro e alegre.</li>
+            <li><strong>Quarta justa:</strong> também conhecida como quarta perfeita, tem distância de 2 tons e meio (5 semitons). É associada a firmeza, equilíbrio e estabilidade, sem soar nem muito tensa nem totalmente relaxada.</li>
+            <li><strong>Quarta aumentada / quinta diminuta:</strong> também chamada de trítono, é um dos intervalos mais dissonantes, mais aberto e tenso que a segunda menor. Tem distância de 3 tons (6 semitons) e uma característica intensa e instável.</li>
+            <li><strong>Quinta justa:</strong> distância de 3 tons e meio (7 semitons). Tem caráter forte e estável; dá peso à nota fundamental e aos acordes, sendo a base dos power chords.</li>
+            <li><strong>Sexta menor:</strong> distância de 4 tons (8 semitons). Dependendo do contexto, pode soar mais tensa ou expressiva, carregando forte carga emocional.</li>
+            <li><strong>Sexta maior:</strong> distância de 4 tons e meio (9 semitons). Intervalo consonante com sonoridade doce, calorosa e alegre.</li>
+            <li><strong>Sétima menor:</strong> distância de 5 tons (10 semitons). Intervalo dissonante com tensão suave, trazendo uma sensação que pede resolução para a nota fundamental, além de soar introspectivo.</li>
+            <li><strong>Sétima maior:</strong> distância de 5 tons e meio (11 semitons). Intervalo aberto e dissonante que cria uma sensação de suspensão, expectativa ou elevação.</li>
+            <li><strong>Oitava justa:</strong> distância de 6 tons (12 semitons). É a repetição da nota fundamental em uma região mais aguda (ou grave), considerada consonância perfeita e totalmente estável.</li>
         </ul>
+
         <h2 id="pt4">Escalas musicais</h2>
-        <p>São um conjunto de notas em sequência, nas quais as notas são organizadas a partir de intervalos fixos. Elas começam e terminam na mesma nota, sendo essa a que define a tonalidade da música(com uma oitava de diferença), também chamada de tônica. Por meio delas que podemos criar melodias, formar acordes para fazer música. Cada nota de uma escala é chamado de grau, indiferente de que nota seja. Há muitas escalas bastante usadas na música sendo, algumas usadas como base para formar outras escalas, outras mais ou pouco usadas, sendo as que são introduzidas primeiras</p>
+        <p>Escalas são conjuntos de notas em sequência, organizadas a partir de intervalos fixos. Elas começam e terminam na mesma nota (com uma oitava de diferença), chamada de <strong>tônica</strong>, que define a tonalidade da música. Cada nota dentro de uma escala recebe o nome de <strong>grau</strong>.</p>
+        <p>É por meio das escalas que criamos melodias e formamos acordes. As mais comuns para começar são:</p>
         <ul>
-            <dl>
-                <li>
-                    <dt>Escala cromatica:</dt>
-                    <dd>tendo como intervalo para todas as notas um semitom de distância. </dd>
-                </li>
-
-                <li>
-                    <dt>Escala maior natural:</dt>
-                    <dd>a primeira que é ensinada, sendo composto por 7 notas, que seguem os seguintes intervalos: tom - tom - semitom - tom - tom - tom. Tem como característica ter um som mais alegre e energetico.</dd>
-                </li>
-
-                <li>
-                    <dt>Escala menor natural:</dt>
-                    <dd>Baseada na escala maior natural, com a diferença do terceiro, sexto e setimo grau serem deslocados um semitom. Assim, os intervalos das notas ficam da seguinte maneira: tom - semitom - tom - tom - semitom - tom. Tem um som caracterizado mais melancolico e profundo.</dd>
-                </li>
-            </dl>
+            <li><strong>Escala cromática:</strong> formada apenas por intervalos de 1 semitom entre todas as notas seguidas.</li>
+            <li><strong>Escala maior natural:</strong> costuma ser a primeira estudada; possui 7 notas e segue os intervalos <em>tom – tom – semitom – tom – tom – tom – semitom</em>. Tem sonoridade mais alegre e energética.</li>
+            <li><strong>Escala menor natural:</strong> baseada na escala maior natural, mas com o 3º, o 6º e o 7º graus abaixados em um semitom. Seus intervalos ficam: <em>tom – semitom – tom – tom – semitom – tom – tom</em>, trazendo um som mais melancólico e profundo.</li>
         </ul>
-        <p>Além dessas, há algumas variações bem comuns da escala menor que são usadas, sendo essas as:</p>
+
+        <p>Além dessas, há variações bastante usadas da escala menor:</p>
         <ul>
-            <dl>
-                <li>
-                    <dt>Menor harmonica:</dt>
-                    <dd>Com a diferença do sétimo grau deslocado a meio tom acima, possui um som mais tenso, misterioso e dramatico, caracteristico de músicas orientais, arábes e flamenco.</dd>
-                </li>
-                <li>
-                    <dt>Menor melódica:</dt>
-                    <dd>Caratezidado por ter tanto a setímo tanto a sexto elevado meio tom (sendo em algumas variações tendo as mesmas notas quando tocado no sentido ascendente). Tem um som mais fluido quase soando como uma escala maior, sendo usado em música clássica e no jazz.</dd>
-                </li>
-            </dl>
+            <li><strong>Menor harmônica:</strong> altera o 7º grau da menor natural meio tom acima, criando um som mais tenso, misterioso e dramático, comum em músicas árabes, orientais e no flamenco.</li>
+            <li><strong>Menor melódica:</strong> eleva tanto o 6º quanto o 7º grau em meio tom (na forma clássica descendente, retorna às notas da menor natural). Tem um som mais fluido que lembra a escala maior na metade superior, muito usada no jazz e na música erudita.</li>
         </ul>
-        
+
         <h2 id="pt5">Acordes</h2>
-        <p>Um conjunto de notas que são tocadas simultaneamente, soando de forma harmonica. As notas que compõe o acorde sempre está na escala respectiva. Os fomatos de acordes mais utilizados são:</p>
+        <p>Um acorde é um conjunto de notas tocadas simultaneamente, soando de forma harmônica. Na maior parte das músicas, essas notas vêm da escala correspondente. Os formatos mais utilizados são:</p>
         <ul>
-            <dl>
-                <li>
-                    <dt>Tríades:</dt>
-                    <dd>o que são mais usados e os primeiros que são ensinados, composto por três notas, sendo essas a tonica (que nomeia o acorde), o terceiro grau e o quinto grau. Eles podem ser tanto maiores tanto menores, dependendo se a terça uitilizada for maior ou menor. <!-- É possível substituir a terça pelo quarto ou segundo grau para formar um acorde suspenso --> </dd>
-                </li>
-
-                <li>
-                    <dt>Quatriades:</dt>
-                    <dd>Formado pelas mesmas notas que de uma tríade, apenas adicionando uma nota a mais, sendo essa muitas vezes utilizado para forma acordes maiores e menores com setima e com nona.</dd>
-                </li>
-
-                <li>
-                    <dt>Power acordes:</dt>
-                    <dd>São os mais simplificados, não possuindo uma forma maoir nem menor, já que o mesmo é composto apenas pela tônica e quinta, sendo muitas vezes possível coloca-lo em qualquer música sem gerar disonância. Muito utilizado no rock, tendo muitas músicas compostas só por power acordes.</dd>
-                </li>
-            </dl>
+            <li><strong>Tríades:</strong> os mais usados e os primeiros a serem aprendidos. São formados por três notas: tônica (que dá nome ao acorde), 3º grau e 5º grau. Podem ser maiores ou menores, dependendo se a terça utilizada é maior ou menor.</li>
+            <li><strong>Tétrades (quatríades):</strong> formadas pelas mesmas notas da tríade com uma quarta nota adicionada, muito usadas para montar acordes com sétima ou nona, maiores ou menores.</li>
+            <li><strong>Power chords:</strong> acordes simplificados compostos apenas pela tônica e pela quinta justa. Como não têm terça, não são nem maiores nem menores, encaixando-se com facilidade em progressões de rock sem gerar conflito tonal.</li>
         </ul>
-        <h2 id="pt6">Campo Harmônico</h2>
-        <p>Assim como nas escalas, há também um conjunto de acordes que podem ser utilizados em uma música conforme a tonalidade da 
-            composição. As notas que formam esses acordes são as mesmas que se encontram na escala harmonica, sendo isso que define as 
-            caracteristicas de um campo harmonico maior para um menor. 
-        </p>
-        <p>Assim como nas escalas, os acordes também são chamados de graus, sendo um campo harmônico composto por sete desses. Como cada 
-            grau será nomeado dependerá da escala que originou o campo, sendo as notas presentes nela o fator que define se é maior, menor, 
-            meio diminuto ou diminuto. Abaixo é possível ver alguns campos harmônicos que são formados a parti das escalas mostradas anteirior
-        </p>
+
+        <h2 id="pt6">Campo harmônico</h2>
+        <p>Assim como nas escalas, existe um conjunto de acordes gerados a partir das notas de cada tonalidade. Como os acordes usam as próprias notas da escala correspondente, é isso que diferencia um campo harmônico maior de um menor.</p>
+        <p>Cada acorde do campo harmônico também é chamado de grau, totalizando sete acordes principais. A qualidade de cada grau (maior, menor, diminuto, meio-diminuto ou aumentado) depende diretamente das notas da escala de origem:</p>
         <ul>
-            <dl>
-                <li>
-                    <dt>Maior: </dt>
-                    <dd>I - IIm - IIIm - IV - V - VIm - VIIø</dd>
-                </li>
-
-                <li>
-                    <dt>Menor: </dt>
-                    <dd>Im - IIø - III - IVm - Vm - VI - VII</dd>
-                </li>
-
-                <li>
-                    <dt>Menor melódico:</dt>
-                    <dd>Im - IIm - III#5 - IV - V - VIø - VIIø</dd>
-                </li>
-
-                <li>
-                    <dt>Menor harmonica:</dt>
-                    <dd>Im - IIø - III#5 - IVm - V - VI - VIIø</dd>
-                </li>
-            </dl>
+            <li><strong>Maior:</strong> I – IIm – IIIm – IV – V – VIm – VII° <em>(ou VIIø em tétrades)</em></li>
+            <li><strong>Menor natural:</strong> Im – II° – III – IVm – Vm – VI – VII <em>(ou IIø em tétrades)</em></li>
+            <li><strong>Menor melódica:</strong> Im – IIm – III+ (#5) – IV – V – VI° – VII° <em>(ou VIø e VIIø em tétrades)</em></li>
+            <li><strong>Menor harmônica:</strong> Im – II° – III+ (#5) – IVm – V – VI – VII°</li>
         </ul>
+        <p class="nota">Legenda: <strong>m</strong> indica acorde menor; <strong>°</strong> indica diminuto; <strong>ø</strong> indica meio-diminuto (quando o acorde tem quatro notas); e <strong>+ (#5)</strong> indica acorde aumentado.</p>
 
         <h2 id="pt7">Harmonia funcional</h2>
-        <p>Sabendo quais acordes do campo harmônico pode-se utilizar em uma tonalidade especifica, agora será necessário entender como 
-            cada um se comportará quando utilizado em uma música. Para isso, há uma parte da teoria musical que possibilitará 
-            a entender melhor isso: A harmonia funcional.
-            Nessa parte será focado as relações dos acordes entre sí em uma tonalidade, ou seja a função que cada um exerce na harmonia tonal 
-            e as sensações geradas por essas mesmas.
-        </p>
-        <p>Primeiramente, deve-se entender qual função o acorde pode excer, sendo determinado pela sensação de tensão e repouso que o mesmo traz 
-            em relação ao acorde que dá nome a tonalidade. Dentre essas funções, estão:
-        </p>
+        <p>Depois de saber quais acordes pertencem a uma tonalidade, o próximo passo é entender como cada um se comporta dentro da música. É disso que trata a harmonia funcional: a relação entre os acordes em uma tonalidade e as sensações de movimento, tensão ou descanso que eles produzem.</p>
+        <p>A função de cada acorde depende de quanto ele soa estável ou tenso em relação ao acorde principal (tônica). As três funções básicas são:</p>
         <ul>
-            <dl>
-                <li>
-                    <dt>Tônica: </dt>
-                    <dd>traz a sensação de estabilidade e resolução, como se a música estivesse repousando. 
-                        É comum algumas músicas tende a sempre a terminar com esse tipo de acorde.
-                    </dd>
-                </li>
-                <li>
-                    <dt>Dominante: </dt>
-                    <dd>transmite uma sensação de tensão, de algo que pede resolução.</dd>
-                </li>
-                <li>
-                    <dt>Subdominante: </dt>
-                    <dd>passa a sensação de movimento, não muito resoluto se comparado se comparado com a tônica. 
-                        Acordes com essa caracteristica são muitos usados como passagem para um acorde dominante.
-                    </dd>
-                </li>
-            </dl>
+            <li><strong>Tônica:</strong> traz sensação de estabilidade e repouso. É comum que as músicas terminem em um acorde de função tônica.</li>
+            <li><strong>Dominante:</strong> transmite tensão e movimento direcionado, criando uma expectativa que pede resolução na tônica.</li>
+            <li><strong>Subdominante:</strong> passa sensação de afastamento ou transição, menos resolutiva que a tônica e menos tensa que a dominante; muito usada como ponte para preparar o acorde dominante.</li>
         </ul>
 
-        
+        <p class="voltar-topo"><a href="#topo">Voltar ao topo ↑</a></p>
     </main>
 </body>
+
 </html>

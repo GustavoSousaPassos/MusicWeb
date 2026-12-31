@@ -1,372 +1,167 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="../img/fGui.ico" type="image/x-icon">
-    <title>MusicWeb - Equipamento</title>
+    <meta name="theme-color" content="#18211b">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../img/fGui.ico" sizes="any">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
     <link rel="stylesheet" href="../estilo/style.css">
+    <title>MusicWeb - Equipamento</title>
 </head>
+
 <body>
-    <header>
-            <a href="../index.html" id="home">MusicWeb</a>
-            <a href="teoria.html">Teoria</a> 
-            <a href="equi.html">Equipamento</a> 
-            <a href="dicas.html">Dicas</a> 
+    <header id="topo" class="menuTopo">
+        <a href="../index.html" id="home">MusicWeb</a>
+        <nav aria-label="Navegação principal">
+            <a href="teoria.html">Teoria</a>
+            <a href="equi.html" aria-current="page">Equipamento</a>
+            <a href="dicas.html">Dicas</a>
+        </nav>
     </header>
 
     <main>
         <h1>Equipamentos Essenciais</h1>
-        
-         <div class="indice">
+
+        <nav class="indice" aria-label="Índice da página">
+            <p class="indice-titulo">Nesta página</p>
             <ol>
                 <li><a href="#pt1">Cabos</a></li>
                 <li><a href="#pt2">Encordoamento</a></li>
                 <li><a href="#pt3">Pedais e pedaleiras</a></li>
-                <li><a href="#pt4">Efeitos</a></li>
+                <li>
+                    <a href="#pt4">Efeitos</a>
+                    <ol>
+                        <li><a href="#pt4-mod">Modulações</a></li>
+                        <li><a href="#pt4-amb">Ambiência</a></li>
+                        <li><a href="#pt4-drv">Drives</a></li>
+                        <li><a href="#pt4-din">Dinâmica</a></li>
+                    </ol>
+                </li>
             </ol>
-        </div>
+        </nav>
 
         <h2 id="pt1">Cabos</h2>
-        <p> Em relação a conectar o instrumento em uma alguma entrada, como um amplificador ou pedaleira por exemplos, podemos utilizar dois tipos de equipamentos para isso: os cabos tradicionais que conhecemos ou os transmissores wireless. No caso do segundo se trata de um dispostivo que transmite um som da guitarra até uma saída sem a necessidade de estarem conectados diretamente, ou seja, uma transmissão sem fio (wireless) que é composto por um tranmissor que estará plugado no instrumento e por um receptor conectado a entrada de som. Por que possam dar a liberdade de locomoção e evitar alguns problemas comuns em cabos, os de boa qualidade tendem a ter preços menos acessíveis e podem sofrer interferências no audio dependendo do ambiente, além de outros como latência (atraso no som), bateria e alcance. Já cabos são mais acessíveis, podendo encontra-los em comprimento na faixa de 3 a 8 metrôs.</p>
-        <p>Dependendo da sua construção pode afetar diretamente na qualidade do som, já que muitas vezes ruídos e chiados podem ser causados por cabos de baixa qualidade, tanto por eles apresentarem pouca resistência fisíca e acabarem com o fio de cobre ou os conectores danificados, tanto por serem feitos de um material não muito refinado que além de não proteger o sinal de interferências, acaba não transportando os sinais eletrícos corretamente até a saída de som. Dê preferência a cabos com baixo AWG (indica a espessura da bobina de cobre, onde quanto mais baixo o valor mais espesso a bobina de cobre, o que seja mais díficil de romper) com OFHC(Oxygen Free High-thermal Copper, ou seja, indica que o cobre usado é mais puro possível para melhor condutividade do sinal) e com blindagem nos conectores (podendo ser tanto uma cobertura de nikel ou pingo de ouro por exemplo).</p>
+        <p>Para conectar a guitarra a um amplificador, pedaleira ou interface, podemos usar cabos tradicionais ou sistemas sem fio (wireless). O sistema sem fio envia o som do instrumento até a entrada sem ligação física, usando um transmissor plugado na guitarra e um receptor ligado ao equipamento de destino.</p>
+        <p>Embora transmissores deem mais liberdade de movimento no palco, modelos confiáveis costumam ser mais caros e ainda exigem atenção a bateria, alcance, latência (pequeno atraso no som) e possíveis interferências de ambiente. Já os cabos tradicionais são mais acessíveis e práticos para o dia a dia, geralmente encontrados em comprimentos entre 3 e 8 metros.</p>
+        <p>A construção do cabo influencia diretamente a qualidade do som. Ruídos e chiados frequentemente vêm de cabos frágeis ou mal blindados, cujos fios internos ou conectores se danificam com facilidade e não protegem o sinal elétrico contra interferências.</p>
+        <p>Na hora da compra, dê preferência a cabos com:</p>
+        <ul>
+            <li><strong>Baixo AWG:</strong> indica a bitola do condutor interno — quanto menor o número AWG, mais espesso é o fio de cobre e maior a resistência física.</li>
+            <li><strong>Cobre OFC / OFHC:</strong> cobre livre de oxigênio (<em>Oxygen-Free Copper</em>), que oferece melhor condutividade e menos perda de sinal.</li>
+            <li><strong>Boa blindagem e conectores reforçados:</strong> plugues de qualidade (com acabamento em níquel ou dourado, por exemplo) e malha de blindagem para reduzir ruídos.</li>
+        </ul>
 
         <h2 id="pt2">Encordoamento</h2>
-        <p>Em questões de cordas, é importante ter pelos menos um cuidado mínimo, pois dependo do seu estado, ela pode influenciar no som. Cordas novas tem um som mais  brilhante, enquanto cordas mais usadas tendem a não ter um som claro, ainda mais se não bem higenizadas, pois enferrujam até podem romper. Há dois paramêtros que se deve considerar, um sendo mais uma questão mais  pessoal enquanto o outro que afeta na qualidade do som: espessura e revestimento. Claro que o ideal seria ter sempre cordas com uma bom revestimento, mas a acessibilidade financeira pode ser tornar muito um impeditivo para isso, porém você não terá tantos problemas caso suas cordas não tenham ou que a blindagem já se desgastou, desdes que sempre você as higienize tirando os resíduos de suor com um pano seco suas cordas.</p>
-        <p>A espessura das cordas afetam mais em uma questão do conforto, podendo influenciar as nunces do som para os ouvidos mais apurados. A medida vai a partir da corda mais fina, onde se encontram na faixa de 0.8 a 0.13. Cordas com uma medida menor são mais confortavéis, porém são mais facéis de romper, enquanto cordas com uma medida maior tem um som mais cheio e são mais resitentes, mas sendo mais desconfortáveis, podendo gerar cortes caso não esteja com os dedos tão calejados.</p>
-        <p>Para o revistemento, cordas mais acessíveis possuem cordas banhadas a níquel, que protegem a corda de oxidação, porém pode se desgastar com o passar do tempo e da utilização, e as revestidas de polimero(como nanoweb ou polyweb), que tem uma proteção maior contra sujeira e oxidação que deixam as cordas durarem por mais tempo mas são as que tem o preço alto.</p>
+        <p>Cuidar das cordas faz diferença real no timbre. Cordas novas têm som mais brilhante e definido, enquanto cordas gastas perdem brilho, oxidam com mais facilidade e podem arrebentar. Mesmo que cordas revestidas tenham preço mais alto, limpar suas cordas com um pano seco após tocar para remover suor e sujeira já prolonga bastante a vida útil delas.</p>
+        <p>Dois parâmetros principais devem ser observados na escolha de um jogo de cordas:</p>
+        <ul>
+            <li><strong>Espessura (calibre):</strong> medida pela espessura da corda mais fina (Mi aguda), normalmente na faixa de <strong>.008 a .013</strong> polegadas (chamadas popularmente de "08" a "013"). Calibres menores são mais macios e confortáveis para bends, mas rompem com mais facilidade; calibres maiores dão som mais cheio e firme, porém exigem mais força dos dedos.</li>
+            <li><strong>Revestimento:</strong> cordas mais acessíveis costumam ser banhadas a níquel, oferecendo boa sonoridade e proteção básica contra oxidação que se desgasta com o uso. Já as cordas com revestimento de polímero (como linhas revestidas de fábrica) resistem bem mais ao suor e duram mais tempo, embora custem mais caro.</li>
+        </ul>
 
         <h2 id="pt3">Pedais e Pedaleiras</h2>
-        <p>Para dar uma incrementada ao som, podendo deixa-lo com mais ambiência, ajustando frequências específicas, torna-lo mais encorpado, usa-se um equipamento que, quando colocado no meio da cadeia de som, ao passar o sinal do som, o modifica. Essa modificação é chamada de efeito, e o equipamento que por ser muita vezes acionado pelo musico através do pés tem o nome de pedal. Há uma vasta variedade de pedais de efeito, cada um com uma característica própria, alguns podendo vir com mais de um efeito. Porém, com o passar do tempo, surgiram inovações que tinham o intuito de dar mais praticidade aos musicos, que além de disponibilizar vários efeitos em um único equipamento, podia-se gravar e alternar vários pré-sets (uma ordem definida pelo musico que podia ser armazenada), criar loops (gravar um pequeno trecho e deixa-lo ser reproduzido várias vezes), entre outras coisas. Esse equipamento é chamado de pedaleira, onde muitos guitarristas utilizam tantos em shows quanto para praticar. </p>
-        <p>Pedais possuem um som único, podendo ter variações dependendo do pedal, facéis de ajustar e aciona-los quando quiser, porém requer cabos e fontes para se conectares na mesma linha de sinal com o amplificador e de fontes adequadas para liga-los. Dependendo da quantidade de pedais e a qualidade das fontes, optar por eles pode ser custoso conforme a estrutura aumenta. Pedaleiras podem ser convenientes a primeira vista porém podem apresentar mais atenção na hora de ajustar os efeitos na cadeia de sinal.</p>
+        <p>Para moldar o timbre — adicionando ambiência, ajustando frequências ou deixando o som mais encorpado e saturado — colocam-se processadores no meio da cadeia de sinal. Quando acionados pelos pés em unidades individuais, recebem o nome de <strong>pedais</strong>. Cada pedal costuma focar em um efeito específico (ou poucos efeitos combinados).</p>
+        <p>Com o tempo surgiram as <strong>pedaleiras</strong>, equipamentos multifuncionais que reúnem dezenas de efeitos em um único aparelho, além de permitirem salvar <em>presets</em> (combinações prontas de efeitos e ordens), criar loops e simular amplificadores.</p>
+        <ul>
+            <li><strong>Pedais individuais:</strong> têm resposta imediata, ajuste simples por knobs físicos e personalidade sonora própria, mas conforme o setup cresce exigem mais cabos de conexão, fontes de alimentação adequadas e maior investimento.</li>
+            <li><strong>Pedaleiras:</strong> oferecem praticidade, portabilidade e grande variedade de timbres em um só aparelho, porém pedem um pouco mais de atenção no início para configurar menus e ajustar a cadeia de efeitos.</li>
+        </ul>
 
         <h2 id="pt4">Efeitos</h2>
-        <p>Na música, podemos ascresentar ao som modificações que podem dar um gosto a mais ao mesmo, deixando-o mais profundo, forte, agressivo por exemplo. Dentre vários efeitos, podemos categoriza-los das seguintes formas:</p>
-        <dl>
-            <ul>
-                <li>
-                    <dt>Modulação:</dt>
-                    <dd>São reponsáveis por alterar as frequências da nota tocada, engrossando o som por exemplo.</dd>
-                </li>
+        <p>Os efeitos modificam o sinal da guitarra para dar mais profundidade, textura, peso ou controle ao som. De modo geral, eles se dividem em quatro categorias principais:</p>
+        <ul>
+            <li><strong>Modulação:</strong> alteram periodicamente parâmetros como fase ou afinação da nota tocada, criando movimento e espessura no som.</li>
+            <li><strong>Ambiência:</strong> dão sensação de espaço e profundidade, simulando reflexões acústicas de ambientes físicos ou ecos.</li>
+            <li><strong>Drives (distorções):</strong> adicionam saturação e sustentação ao sinal, deixando o timbre mais quente, encorpado ou agressivo — essenciais no rock e derivados.</li>
+            <li><strong>Dinâmicos:</strong> controlam a variação de volume e intensidade do sinal entre notas fracas e fortes.</li>
+        </ul>
 
-                <li>
-                    <dt>Ambiência:</dt>
-                    <dd>
-                        Por meio desses que o som obtém mais profundidade e caracteristicas que somente poderiam ser obitdas somente pela
-                        acústica do lugar.
-                    </dd>
-                </li>
-                
-                <li>
-                    <dt>Drives(distorções):</dt>
-                    <dd>Muito essencial para o rock, responsável por deixar o som com mais sustain, mais quente.</dd>
-                </li>
+        <h3 id="pt4-mod">1. Modulações</h3>
 
-                <li>
-                    <dt>Dinamicos: </dt>
-                    <dd>Reponsvel pelo controle da intensidade do volume e sinal do som.</dd>
-                </li>
-            </ul>
-        </dl>
-        
-        <ol>
-            <li><h3>Modulações</h3></li>
-            <dl>
-                <dt>Chorus: </dt>
-                <dd>
-                    Duplica o som produzido por meio de variações periódicas de afinação. 
-                    Funciona da seguinte maneira: a nota tocada ao passar pelo pedal e copiada, 
-                    onde essa cópia sofre uma alteração no tom e enviada junto com a nota tocada. 
-                    Dentre suas variações, por padrão sempre haverá os seguintes knobs:
-                
-                    <dl class="sub-list">
-                        <ul>
-                            <li>
-                                <dt>Rate(taxa):</dt> 
-                                <dd>
-                                    Determina a velocidade da ondulação, ou seja, o quão rápido o sinal da cópia vai
-                                    subir e descer, tendo um som mais vibrante e tremulo conforme o nível de rate sobre;
-                                </dd>
-                            </li>
+        <h4>Chorus</h4>
+        <p>Duplica o som produzido aplicando pequenas variações periódicas de afinação na cópia e somando-a ao sinal original. O resultado lembra vários instrumentos tocando juntos com leves diferenças entre si. Os controles mais comuns são:</p>
+        <ul>
+            <li><strong>Rate (taxa):</strong> define a velocidade da ondulação; quanto maior o nível, mais rápido e vibrante o efeito soa.</li>
+            <li><strong>Depth:</strong> determina a profundidade da modulação aplicada na afinação da cópia.</li>
+        </ul>
 
-                            <li>
-                                <dt>Depth:</dt> 
-                                <dd>determina o quanto da afinação da cópia será modulado;</dd>
-                            </li>
-                        </ul>
-                    </dl>
-                </dd>
-                <br>
-                <dt>Phaser: </dt>
-                <dd>
-                    Faz uma duplicada do sinal, onde essa sofre alterações a fase da onda em relação ao som original, gerando um som ondulado, 
-                    giratório, como se estivesse de baixo d'água. Tem como caracteristica um som mais mecânico e metalico. Na maioria dos pedais
-                    com esse efeito, não costumam encontrar muitos knobs para equalizar o som, sendo o essencial o primeiro encontrado logo abaixo 
-                    
-                    <dl class="sub-list">
-                        <ul>
-                            <li>
-                                <dt>Speed/rate:</dt> 
-                                <dd>
-                                    define a velocidade da oscilação do sinal, começando de um som mais lento e relaxante
-                                    até algo mais agitado e tremolo.
-                                </dd>
-                            </li>
-                        </ul>
-                    </dl>
-                </dd>
-            </dl>
-            <br>
+        <h4>Phaser</h4>
+        <p>Cria uma cópia do sinal e altera continuamente a fase da onda em relação ao som original, gerando um timbre ondulado, giratório e com leve caráter metálico (muito associado a um som "submerso"). Costuma ter poucos controles, sendo o principal:</p>
+        <ul>
+            <li><strong>Speed / Rate:</strong> define a velocidade da oscilação, indo de um movimento lento e suave até um efeito mais agitado.</li>
+        </ul>
 
-            <li><h3>Ambiência</h3></li>
-            <dl>
-                <dt>Delay: </dt>
-                <dd>Retarda a chegada do sinal até o amplificador, fazendo com que o mesmo seja reproduzido com atrasos. 
-                    Isso consequentemente faz com que com que o som fique ecoando. Na maioria dos pedais com esse efeito
-                    pode-se encontrar os seguintes knobs para modular:
+        <h3 id="pt4-amb">2. Ambiência</h3>
 
-                    <dl class="sub-list">
-                        <ul>
-                            <li>
-                                <dt>Time:</dt> 
-                                <dd>Define a duração de cada repetição, desde as mais curtas e sutis até as mais longas e profundas</dd>
-                            </li>
+        <h4>Delay</h4>
+        <p>Atrasa a chegada de cópias do sinal até o amplificador, fazendo o som se repetir em forma de eco. Na maioria dos pedais de delay encontramos:</p>
+        <ul>
+            <li><strong>Time:</strong> define o tempo entre cada repetição, desde ecos curtos (como <em>slapback</em>) até repetições longas e espaçadas.</li>
+            <li><strong>Repeat (Feedback):</strong> determina quantas repetições ocorrem após cada palhetada.</li>
+            <li><strong>Volume / Mix / Level:</strong> controla quanto do efeito aparece misturado ao som limpo da guitarra.</li>
+        </ul>
 
-                            <li>
-                                <dt>Repeat:</dt> 
-                                <dd>Determina a quantidades de repetições geradas a cada palhetada.</dd>
-                            </li>
+        <h4>Reverb</h4>
+        <p>Simula a reverberação natural de lugares fechados — quando o som reflete em paredes, teto e chão milhares de vezes em intervalos de milissegundos, formando uma "cauda" contínua que traz sensação de espaço.</p>
+        <p>Dependendo do circuito ou do algoritmo usado, o reverb assume características diferentes:</p>
+        <ul>
+            <li><strong>Spring:</strong> som mais "molhado" e característico de amplificadores clássicos (como os antigos Fender). Originalmente era gerado por molas reais ligadas ao circuito, produzindo leves estalos metálicos; funciona muito bem em blues, country e surf rock.</li>
+            <li><strong>Plate:</strong> som aberto, brilhante e denso, com decaimento médio. Surgiu com grandes placas metálicas suspensas em estúdio e funciona bem quando se busca presença sem alongar demais o som.</li>
+            <li><strong>Room:</strong> cauda curta e discreta, como tocar em uma sala pequena. Ótimo para deixar o timbre mais natural e menos seco sem embolar solos rápidos.</li>
+            <li><strong>Hall:</strong> cauda longa, com bastante profundidade e sustentação, ideal para passagens atmosféricas, acordes abertos e solos lentos.</li>
+        </ul>
+        <p>Entre os principais knobs encontrados em pedais de reverb estão:</p>
+        <ul>
+            <li><strong>Decay / Time:</strong> define a duração da cauda da reverberação.</li>
+            <li><strong>Level / Mix:</strong> determina a quantidade do efeito presente no sinal.</li>
+            <li><strong>Type / Mode:</strong> seleciona o estilo de reverb desejado (spring, room, hall, plate etc.).</li>
+        </ul>
 
-                            <li>
-                                <dt>Volume:</dt> 
-                                <dd>
-                                    indica o quanto do efeito estará presente no som.
-                                    Quanto mais o knob estiver para esquerda, mais o som limpo da guitarra será escutado
-                                </dd>
-                            </li>
-                        </ul>
-                    </dl>
-                </dd>
-                <br>
-                <dt>Reverb: </dt>
-                <dd>
-                    Simula a reverberação(ou seja, quando som produzido reflete de volta do teto, paredes e no chão várias vezes e se misturam, gerando um som
-                    ambiente) que é gerada em lugares fechados. O equipamento gera milhares dessas reflexões, atrasando em intervalos de milessegundos e alterando a intensidade cada uma,
-                    o que causa consequentemente um som contínuo (que é chamado de cauda) que traz a sensação de espaço e profundidade.
-                    <p>
-                        Com as várias maneiras que surgiram para reproduzir esse efeito, dependendo do equipamento ou de algum componente
-                        usado no circuito, a reverberação gerada poderia receber algumas características a mais, sendo cada mudança formava
-                        um tipo diferente de reverb. Esses tipos são classificados como: 
-                    </p>
+        <h4>Rotary</h4>
+        <p>Simula o som clássico de caixas acústicas com alto-falantes giratórios (como os antigos gabinetes Leslie). Ao girar virtualmente o som no espaço, mistura modulação de fase e variação de volume com sensação de ambiência tridimensional. O ajuste principal costuma ser o controle de velocidade (<strong>Speed / Rate</strong>) para alternar entre um movimento lento e envolvente ou rápido e pulsante.</p>
 
-                    <ul>
-                        <dl class="sub-list">
-                            <li>
-                                <dt>Spring: </dt>
-                                <dd> 
-                                    Caracteriazado por um som mais molhado e um pouco tremolo. O primeiro tipo de cicuito construido 
-                                    para gerar o efeito, sendo composto por um conjunto de molas conectadas junto circuito eletrônico,
-                                    que ao balaçarem por causa das vibrações do sinal, produziam o efeito. Era presente em amplificadores
-                                    antigos da fender. Possui leves estalos por causa do balanço das molas. Adequado para blues, country
-                                    e para um timbre vintage.
-                                </dd>
-                            </li>
+        <h3 id="pt4-drv">3. Drives</h3>
 
-                            <li>
-                                <dt>Plate: </dt>
-                                <dd>
-                                    Caracterizado por um som mais aberto com uma duração média, menos profundo porém mais brilhante e denso. 
-                                    Era gerado por meio de placas metálicas penduradas no amplificador. Bem util para a maioria
-                                    das situações que não se necessite que o som se prolongue tanto.
-                                </dd>
-                            </li>
+        <h4>Overdrive</h4>
+        <p>Projetado para reproduzir o som de um amplificador valvulado levado ao limite. Essa saturação suave deixa os agudos mais controlados (por causa de uma leve compressão natural) e aumenta a sustentação das notas, respondendo bem à força da palhetada. Seus controles padrão são:</p>
+        <ul>
+            <li><strong>Drive / Gain:</strong> determina o quanto o som será saturado.</li>
+            <li><strong>Tone:</strong> regula a quantidade de frequências agudas no timbre (mais fechado à esquerda, mais brilhante à direita).</li>
+            <li><strong>Level:</strong> controla o volume de saída do pedal, podendo ser usado também para empurrar a entrada do amplificador.</li>
+        </ul>
 
-                            <li>
-                                <dt>Room: </dt>
-                                <dd>
-                                    Possui uma cauda curta e soa mais discreto, como se estivesse dentro de uma sala pequena. Bom para 
-                                    deixar o som mais natural e menos seco, sem que o som se embole ao tocar solos rápidos com mais 
-                                    velocidade.
-                                </dd>
-                            </li>
+        <h4>Distortion</h4>
+        <p>Realiza um processo de <em>clipping</em> mais intenso (cortando e achatando os picos da onda sonora quando o sinal ultrapassa certo limite), resultando em um timbre mais agressivo e encorpado. Diferente do overdrive, reage de modo mais constante independentemente da intensidade da palhetada. Os principais ajustes são:</p>
+        <ul>
+            <li><strong>Gain:</strong> determina o nível de saturação/clipping aplicado.</li>
+            <li><strong>Tone:</strong> equilibra graves e agudos no som distorcido.</li>
+            <li><strong>Level:</strong> define o volume final enviado ao próximo equipamento da cadeia.</li>
+        </ul>
 
-                            <li>
-                                <dt>Hall: </dt>
-                                <dd>
-                                    Possui uma cauda bem longa, com bastante profundidade e duração. Ótimo para um som atmosferico,
-                                    solos lentos, acordes abertos e notas que duram mais.
-                                </dd>
-                            </li>
-                        </dl>
-                    </ul>
+        <h4>Fuzz</h4>
+        <p>Foi o primeiro efeito de saturação desenvolvido para guitarra. Ele leva o <em>clipping</em> ao extremo — deixando o formato da onda quase quadrado —, o que gera um som bem encorpado, rasgado e quase sintético, muito marcante no rock psicodélico e no stoner rock. Costuma trazer:</p>
+        <ul>
+            <li><strong>Gain / Sustain / Fuzz:</strong> ajusta a intensidade da saturação, indo de notas ainda definidas no mínimo até uma parede sonora densa e sustentada.</li>
+            <li><strong>Tone:</strong> regula os agudos, variando entre um timbre fechado e pesado ou mais aberto e cortante.</li>
+            <li><strong>Volume / Level:</strong> controla o nível de saída para o amplificador.</li>
+        </ul>
 
-                    <p>
-                        Em relação aos knobs encontrados nos pedais com esse efeito, sempre será possivel encontrar alguns que 
-                        definiram com o efeito se comportará em sua essência. Dentre eles estão:
-                    </p>
+        <h3 id="pt4-din">4. Dinâmica</h3>
 
-                    <ul>
-                        <dl class="sub-list">
-                            <li>
-                                <dt>Decay/time: </dt>
-                                <dd>Define a duração da cauda, sendo niveis mais baixos deixam a reverberação mais fraca </dd>
-                            </li>
-                            
-                            <li>
-                                <dt>Level: </dt>
-                                <dd>Determina o quanto da reverberação estará presente no sinal.</dd>
-                            </li>
+        <h4>Compressor</h4>
+        <p>Equilibra a diferença de volume entre notas tocadas com pouca força e notas mais fortes, deixando as mais fracas mais audíveis e contendo picos excessivos. Para isso, "espreme" os picos que ultrapassam certo limite de amplitude, tornando o som mais uniforme. Seus principais controles são:</p>
+        <ul>
+            <li><strong>Threshold:</strong> define o limite de amplitude a partir do qual o sinal passa a ser comprimido.</li>
+            <li><strong>Sustain / Ratio:</strong> controla a intensidade da compressão; níveis maiores prolongam a sustentação das notas mais suaves.</li>
+            <li><strong>Attack:</strong> determina o quão rápido a compressão atua após a palhetada — valores baixos preservam mais o ataque natural antes de comprimir.</li>
+            <li><strong>Release:</strong> indica quanto tempo a compressão leva para parar de agir após o pico; ajustes curtos demais podem causar um efeito de "respiração" (<em>pumping</em>) no volume.</li>
+        </ul>
 
-                            <li>
-                                <dt>Type:</dt>
-                                <dd>Configura qual o tipo de reverberação será utilizado (spring, room, hall, etc.).</dd>
-                            </li>
-                        </dl>
-                    </ul>
-                </dd>
-                <br>
-                <dt>Rotatory</dt>
-            </dl>
-
-            <li><h3>Drives</h3></li>
-            <dl>
-                <dt>Overdrive: </dt>
-                <dd>Criado e projetado para simular o som de um amplificador valvulado quando elevado ao máximo. Esse som saturado é 
-                    caracterizado por ter os agudos mais controlados(como resultado de uma leve compressão consequente dessa mesma saturação) 
-                    e pela sustentação da nota durar por mais tempo. Os principais knobs que se encontra-se nos pedais para equalizar esse efeito,
-                    muitas vezes são nomeados da seguinte forma:  
-                    <ul>
-                        <dl class="sub-list">
-                            <li>
-                                <dt>Drive:</dt> 
-                                <dd>Determina o quanto o som vai ser saturado</dd>
-                            </li>
-                            <li>
-                                <dt>Tone:</dt>
-                                <dd>Define a quantidade de frequencias agudas que estarão presentes no som. Ou seja, quanto maior o
-                                    nivel, mais brilhante o som fica.
-                                </dd>
-                            </li>
-                            <li>
-                                <dt>Level:</dt>
-                                <dd>
-                                    determina o volume de saída do pedal. Quanto mais nivelado para a direita, mais  o som e projetado 
-                                    pelo pedal, fazendo que o pedal empurre o volume do amplificador.
-                                </dd>
-                            </li>
-                        </dl>
-                    </ul>
-                </dd>
-                <br>
-                <dt>Distortion: </dt>
-                <dd>Faz o processo de clipping (quando o sinal é aumentado a ponto mais do que o limete, 
-                    fazendo as pontas da onda sejam cortadas e achatadas), deixando o som mais agressivo e 
-                    intenso. Diferente do anterior, esse não depende do ataque da palheta para influenciar
-                    em como o som satura. Contém os seguintes knobs:
-
-                    <ul>
-                        <dl class="sub-list">
-                            <li>
-                                <dt>Gain: </dt>
-                                <dd>determina o quanto o som será clipado.</dd>
-                            </li>
-
-                            <li>
-                                <dt>Tone: </dt>
-                                <dd>regula as frequências agudas no som, onde nivéis baixos deixam o som mais cheio e grave,
-                                    enquanto nivéis alto deixam o mesmo mais brilhante.
-                                </dd>
-                            </li>
-
-                            <li>
-                                <dt>Level:</dt>
-                                <dd>Define a quantidade do efeito no som da guitarra.</dd>
-                            </li>
-                        </dl>
-                    </ul>
-                </dd>
-
-                <dt>Fuzz:</dt>
-                <dd>
-                    Sendo o primeiro efeito de saturação a ser desenvolvido, leva o processo de clipping ao extremo (deixando a onda do 
-                    sinal praticamente quadrada), o que faz com que o som fique mais encorpado, rasgado e quase sintetico. Muito usado na 
-                    música psicoldelica. 
-
-                    <ul>
-                        <dl class="sub-list">
-                            <li>
-                                <dt>Gain / sustain / fuzz</dt>
-                                <dd>
-                                    determina a quantidade de saturação do som. Com o knob no minimo, a saturação e menos agressiva com
-                                    notas mais definidas e, conforme vai aumentando, gera um mais intenso e com maior sustentação. 
-                                </dd>
-                            </li>
-
-                            <li>
-                                <dt>Tone:</dt>
-                                <dd>
-                                    define a quantidade de frequências agudas presente no som, começando com o som mais fechado em incorpado
-                                    em nivéis mais baixos, ficando mais aberto e brilhante conforme vai aumentado. 
-                                </dd>
-                            </li>
-
-                            <li>
-                                <dt>Volume/ level:</dt>
-                                <dd>
-                                    Controla o nível de sinal que sai do pedal para o amplificador. Quando baixo, há pouco volume saindo, 
-                                    mas quando mais alto, mais elevado (ao ponto de saturar um pouco a entrada do amplificador.)
-                                </dd>
-                            </li>
-                        </dl>
-                    </ul>
-                </dd>
-            </dl>
-
-            <li><h3>Dinâmica</h3></li>
-            <dl>
-                <dt>Compressor: </dt>
-                <dd>
-                    Ajusta as variações de volume entre as notas de modo que as mais fracas fiquem mais perceptíveis e as mais fortes não 
-                    se sobressaiam tanto. Para isso, o equipamento "espreme" os picos do sinal que excedem certo nível de amplitude, de 
-                    maneira que o som fique mais uniforme. Os principais knobs encontrados nesse pedal são:
-
-                    <dl class="sub-list">
-                        <ul>
-                            <li>
-                                <dt>Threshold:</dt>
-                                <dd>Determina o limite de amplitude do sinal, ou seja em que altura o som será comprimido.</dd>
-                            </li>
-
-                            <li>
-                                <dt>Sustain:</dt>
-                                <dd>
-                                    Define  a intensidade da compressão no som. Quanto maior o nível do sustain, maior a duração das notas mais 
-                                    fracas.
-                                </dd>
-                            </li>
-
-                            <li>
-                                <dt>Attack:</dt>
-                                <dd>
-                                    determina quando a compressão afetará o som, onde niveis mais baixos deixam o ataque da palheta passar antes do 
-                                    som comprimir, enquanto niveis mais altos achatam o som quase instantaneamente.
-                                </dd>
-                            </li>
-
-                            <li>
-                                <dt>Release:</dt>
-                                <dd>
-                                    indica quanto tempo a compressão irá para atuar no sinal. Em niveis baixos o sinal o sinal pode sofrer
-                                    um pumping(quando parece que o som está respirando, subindo e descendo sem parar).
-                                </dd>
-                            </li>
-
-                        </ul>
-                    </dl>
-
-                </dd>
-            </dl>
-        </ol>
+        <p class="voltar-topo"><a href="#topo">Voltar ao topo ↑</a></p>
     </main>
 </body>
+
 </html>
